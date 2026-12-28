@@ -1,0 +1,51 @@
+EmployeeKey,EmployeeName,HireDate,Role,GeographyKey
+1,Youssef El-Sayed,12/13/2018,Support,4
+2,Fatima Abdallah,2/13/2018,Warehouse,6
+3,Nora Kamal,7/13/2019,Warehouse,32
+4,Ali Kamal,12/21/2023,Sales Rep,20
+5,Mona El-Sayed,11/29/2024,Manager,39
+6,Hassan El-Sayed,10/7/2022,Digital Marketing,34
+7,Hassan Garcia,9/27/2020,Digital Marketing,34
+8,Nora Omarson,6/23/2018,Digital Marketing,18
+9,Ali Johnson,11/15/2023,Manager,18
+10,John Smith,2/12/2022,Manager,11
+11,Fatima Garcia,7/28/2018,Warehouse,28
+12,Ali Hassan,11/30/2019,Support,37
+13,Mohamed Garcia,10/20/2020,Digital Marketing,6
+14,Khaled Smith,4/3/2021,Support,20
+15,Ali Lee,12/20/2020,Manager,25
+16,Ahmed Ibrahim,5/18/2024,Warehouse,10
+17,Sara Lee,10/13/2023,Sales Rep,31
+18,Ali Omarson,6/23/2023,Sales Rep,23
+19,Omar El-Sayed,11/26/2024,Warehouse,4
+20,Omar Lee,12/20/2021,Sales Rep,15
+21,Ahmed Garcia,2/2/2020,Warehouse,26
+22,Omar El-Sayed,2/20/2019,Warehouse,39
+23,Ali Brown,12/14/2018,Digital Marketing,17
+24,Fatima Johnson,8/10/2022,Sales Rep,31
+25,Ali El-Sayed,9/30/2019,Support,14
+26,Sara Abdallah,6/8/2022,Support,35
+27,Lina Garcia,10/21/2022,Manager,12
+28,Fatima Lee,3/22/2019,Warehouse,24
+29,Nora Abdallah,10/25/2019,Manager,5
+30,Omar Hassan,1/24/2018,Support,7
+31,Hassan Brown,3/30/2019,Manager,30
+32,Lina El-Sayed,7/2/2019,Warehouse,25
+33,Mona Garcia,5/10/2018,Manager,21
+34,Nora Brown,5/18/2023,Support,17
+35,Mohamed Hassan,6/27/2023,Digital Marketing,6
+36,Ali Ibrahim,6/6/2019,Support,30
+37,Khaled Hassan,8/18/2023,Warehouse,20
+38,John Smith,3/18/2019,Sales Rep,36
+39,John Johnson,11/10/2021,Digital Marketing,37
+40,Ahmed Ibrahim,8/26/2020,Sales Rep,1
+41,Nora Garcia,10/26/2022,Digital Marketing,8
+42,Hassan El-Sayed,11/15/2022,Warehouse,35
+43,Lina Lee,6/14/2023,Sales Rep,30
+44,Khaled Hassan,10/11/2020,Digital Marketing,7
+45,John Kamal,2/5/2020,Manager,16
+46,Lina Smith,12/15/2020,Manager,7
+47,Nora Hassan,3/23/2020,Warehouse,33
+48,Hassan Smith,8/20/2023,Digital Marketing,14
+49,John Brown,8/18/2024,Manager,27
+50,Sara Smith,6/26/2019,Warehouse,23
