@@ -42,6 +42,23 @@
 
 **Recommendations:** Maintain balanced inventory and marketing budgets across all territories, analyze regional profit margins to uncover higher-margin markets, and launch targeted local promotions in East and North to spark breakout growth.
 
+## Top 5 & Top Bottom 5 total_sales_rwevenue by employee_name 
+
+<img width="604" height="251" alt="both top 5 bottom total sale  by epmoyee name" src="https://github.com/user-attachments/assets/684441ba-0bf1-4e73-b696-5a9fcdd025f6" />
+
+**Insights:** Top 5 employees generate $2.8M–$2.9M each (led by Khaled Hassan and Omar El-Sayed at $2.9M), while bottom 5 earn $1.33M–$1.35M—showing top reps deliver more than double the lowest performers' revenue.
+
+**Recommendations:** Reward top reps like Khaled Hassan and Omar El-Sayed, pair them with lower performers (Mona El-Sayed, John Johnson) for targeted sales coaching, and replicate top-performer selling habits across the team.
+
+## Top 10 & Top Bottom 10 total_sales_revenue by high_value_customers
+
+<img width="582" height="218" alt="both top   bottom 10 highest value customers" src="https://github.com/user-attachments/assets/cfe6582a-1c6c-4e3e-8a8f-b39e87e2428e" />
+**Insights:** Top 5 employees generate $2.8M–$2.9M each (led by Khaled Hassan and Omar El-Sayed at $2.9M), while bottom 5 earn $1.33M–$1.35M—showing top reps deliver more than double the lowest performers' revenue.
+
+**Recommendations:** Reward top reps like Khaled Hassan and Omar El-Sayed, pair them with lower performers (Mona El-Sayed, John Johnson) for targeted sales coaching, and replicate top-performer selling habits across the team.
+
+
+
 
 
 
