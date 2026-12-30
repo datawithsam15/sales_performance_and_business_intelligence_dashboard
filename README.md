@@ -48,6 +48,22 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 
 •	Who are the highest-value customers?
 
+## PROBLEM STATEMENT
+
+# Charts Requirement
+**How are total sales changing over time?** — Visualized using an Area Chart (total_sales_revenue by month) to highlight monthly revenue trends, peaks, and dips.
+
+**Which products generate the highest sales?** — Visualized using a Clustered Bar Chart (total_sales_revenue by product_name) to rank top-performing products side by side.
+
+**Which product categories contribute the most to total sales?** — Visualized using a Donut Chart (total_sales_revenue by category) to show each category's percentage share of overall revenue.
+
+**Which geographical regions generate the most sales?** — Visualized using a Clustered Bar Chart (total_sales_revenue by region) to compare sales performance across regions.
+
+**Which employees generate the highest sales?** — Visualized using a Clustered Bar Chart (total_sales_revenue by employee_name) to rank top-performing sales employees.
+
+**Who are the highest-value customers?** — Visualized using a Table Visual (highest_value_customers) displaying each top customer's total sales revenue, total orders, and average order value.
+
+
 ## DASHBORED OVERVIEW
 
 
