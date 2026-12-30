@@ -91,6 +91,11 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 * Dashboard Design & Trend Analysis: Combined KPI cards, Area, Bar, Donut, and Table visuals to track performance over time.
 
 
+About me
+
+Hi, I'm Sam. I'm a Data Analyst passionate about turning raw datasets into clean data models and actionable business intelligence. I build end-to-end analytics solutions using Power BI, Power Query, DAX, SQL, and Excel.
+
+ Follow me on LinkedIn(linkedin.com/in/nwokolo-samuel-c-477870372)  for more data analytics projects, Power BI dashboards, and SQL tips!
 
 
 
