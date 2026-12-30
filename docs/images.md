@@ -48,6 +48,7 @@
 
 <img width="293" height="185" alt="top 10 bottom highest value customers" src="https://github.com/user-attachments/assets/4ef0cec2-7618-45b9-acf1-775ca5973196" />
 
+
 <img width="582" height="218" alt="both top   bottom 10 highest value customers" src="https://github.com/user-attachments/assets/c28b6d11-abe5-477c-9022-680724b28e71" />
 
 
