@@ -26,6 +26,22 @@
 
 **Recommendations:** Protect stock and visibility for top earners like ACC-KEY-184 and ELE-LAP-027, while reviewing low performers like OUT-TEN-105 and KIT-APP-167 for promotions, bundling, or discontinuation.
 
+## total_sales_revenue by category
+
+<img width="534" height="299" alt="sales_by_category" src="https://github.com/user-attachments/assets/eefa693e-bd56-457a-a711-626c7e03aa9a" />
+
+**Insights:** Revenue is well-balanced across all six categories, led by Clothing at $14M (20.37%), Accessories ($13M, 18.73%), and Kitchen ($13M, 18.18%), while Outdoors ($10M, 13.67%) and Furniture ($10M, 13.58%) trail slightly.
+
+**Recommendations:** Cross-sell top Clothing and Accessories items with Furniture and Outdoors products, and launch targeted seasonal promotions to boost sales in lower-contributing categories.
+
+## total_sales_revenue by region
+
+<img width="600" height="335" alt="total_sales_by_region" src="https://github.com/user-attachments/assets/4d4732c1-1a7c-4063-9cbd-d43b358beb96" />
+
+**Insights:** Sales revenue is tightly balanced across all five regions ($14.0M–$14.3M), led slightly by Central ($14.3M) and South ($14.2M), while East ($14.0M) trails marginally—showing consistent nationwide demand without regional dependency.
+
+**Recommendations:** Maintain balanced inventory and marketing budgets across all territories, analyze regional profit margins to uncover higher-margin markets, and launch targeted local promotions in East and North to spark breakout growth.
+
 
 
 
