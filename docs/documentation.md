@@ -18,3 +18,14 @@
 
 **Recommendations:** Scale inventory and ads ahead of December's festive rush, launch targeted promotions during slower months (February, September), and replicate 2024's growth drivers to surpass the $10.20M peak.
 
+## Top 5 & Top Bottom 5 total_sales_revenue by product_name
+
+<img width="491" height="176" alt="top 5   top bottom 5 total sales by product_name" src="https://github.com/user-attachments/assets/c6d39a50-95d0-464b-afef-3628b72e5821" />
+
+**Insights:** Top products earn $0.86M–$0.98M each (led by ACC-KEY-184 at $0.98M), while bottom products generate just $12K–$21K (led by OUT-TEN-105 at $12K)—a massive revenue gap between top and lagging SKUs.
+
+**Recommendations:** Protect stock and visibility for top earners like ACC-KEY-184 and ELE-LAP-027, while reviewing low performers like OUT-TEN-105 and KIT-APP-167 for promotions, bundling, or discontinuation.
+
+
+
+
