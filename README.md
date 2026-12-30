@@ -70,6 +70,28 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 <img width="635" height="374" alt="dashbored overview" src="https://github.com/user-attachments/assets/2e8dd372-455e-4fe7-ac1c-8db0a1726e1e" />
 
 
+## TOOL USED
+•	Power BI Desktop
+
+•	Power Query
+
+•	DAX(Data Analysis Expression
+
+•	Microsoft Excel(for raw data preparation)
+
+## TECHNIQUE APPLIED
+* Data Cleaning & Transformation (Power Query): Deduplicated, standardized, formatted, merged, and enriched raw data with surrogate keys.
+  
+* Star Schema Data Modeling: Modeled one-to-many relationships linking fact_sales to five dimension tables.
+  
+* DAX Calculations: Built explicit KPI measures (Total Sales, Total Orders, Total Profit, Total Customers, AOV) in a dedicated measures table.
+  
+* Interactive Filtering & Top-N Analysis: Applied region/date slicers and Top-N visual filters to isolate top performers.
+  
+* Dashboard Design & Trend Analysis: Combined KPI cards, Area, Bar, Donut, and Table visuals to track performance over time.
+
+
+
 
 
 
