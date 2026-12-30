@@ -48,3 +48,14 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 
 •	Who are the highest-value customers?
 
+## DASHBORED OVERVIEW
+
+
+<img width="635" height="374" alt="dashbored overview" src="https://github.com/user-attachments/assets/2e8dd372-455e-4fe7-ac1c-8db0a1726e1e" />
+
+
+
+
+
+
+
