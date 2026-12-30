@@ -1,1 +1,8 @@
-
+•	avg_order_value = DIVIDE([total_sales_revenue], [total_sales]
+•	top_product_sales = MAXX(VALUES(dim_product[product_name]), CALCULATE([total_sales_revenue]))
+•	total_customers = DISTINCTCOUNT(fact_sales[customer_key])
+•	total_orders = COUNTROWS(fact_sales)
+•	total_profit = SUM(fact_sales[profit])
+•	total_quantity = SUM(fact_sales[quantity])
+•	DISTINCTCOUNT(fact_sales[sales_key])
+•	total_sales_revenue = SUM(fact_sales[sales_amount]
