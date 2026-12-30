@@ -71,6 +71,7 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 
 ## OVERALL INSIGHT
 **Overall Insights:** From 2018 to 2024, the business achieved strong profitability ($71M revenue, $25.1M profit, ~35.4% margin) driven by a $706 average order value and loyal repeat buyers (2K customers across 100K orders). Revenue is well-balanced across regions ($14.0M–$14.3M) and categories (led by Clothing at $14M / 20.37%), peaks during December's festive season, and rebounds to $10.16M in 2024—though wide performance gaps separate top and bottom SKUs, sales reps, and customer order frequency.
+
 **Overall Recommendations:** Launch tiered loyalty rewards to retain high-frequency VIP customers (like Youssef Ibrahim) while running targeted reorder campaigns to lift purchase frequency among lower-spending accounts (like Ali Johnson). Scale inventory and marketing ahead of December's festive rush while promoting slow months (February, September). Protect stock for top SKUs, bundle or review weak products and categories, and pair top sales reps (Khaled Hassan, Omar El-Sayed) with lower performers for structured coaching.
 
 
