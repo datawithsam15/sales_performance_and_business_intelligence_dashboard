@@ -75,6 +75,21 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 **Overall Recommendations:** Launch tiered loyalty rewards to retain high-frequency VIP customers (like Youssef Ibrahim) while running targeted reorder campaigns to lift purchase frequency among lower-spending accounts (like Ali Johnson). Scale inventory and marketing ahead of December's festive rush while promoting slow months (February, September). Protect stock for top SKUs, bundle or review weak products and categories, and pair top sales reps (Khaled Hassan, Omar El-Sayed) with lower performers for structured coaching.
 
 
+## Business Problems Solved Through Data-Driven Insights
+
+1. **Sales Trends and Seasonality:** Helps business managers anticipate high-demand periods, prevent stockouts during festive seasons, and plan promotions during slower months.
+
+2.**Product Performance:** Helps retailers identify best-selling and slow-moving products, optimise inventory, reduce unnecessary stock costs, and allocate shelf space more effectively.
+
+3.**Category Performance:** Helps business owners understand which product categories generate the most revenue, enabling better marketing budget allocation and strategic business decisions.
+   
+4. **Regional and Employee Performance:** Helps managers evaluate sales performance across different regions and employees, identify underperforming areas, and provide targeted support where necessary.
+
+5.**Customer Performance:** Helps retailers identify their most valuable customers, reward customer loyalty, and develop targeted strategies to re-engage customers with declining purchasing activity.
+
+**The goal is simple:** To transform sales data into actionable business insights that help managers and retailers make informed decisions, improve operational efficiency, and drive business growth.
+
+
 ## TOOL USED
 •	Power BI Desktop
 
