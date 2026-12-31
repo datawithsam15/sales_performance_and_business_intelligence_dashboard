@@ -77,13 +77,13 @@ This project focuses on analyzing sales data to uncover meaningful business insi
 
 ## Business Problems Solved Through Data-Driven Insights
 
-1. **Sales Trends and Seasonality:** Helps business managers anticipate high-demand periods, prevent stockouts during festive seasons, and plan promotions during slower months.
+1.**Sales Trends and Seasonality:** Helps business managers anticipate high-demand periods, prevent stockouts during festive seasons, and plan promotions during slower months.
 
 2.**Product Performance:** Helps retailers identify best-selling and slow-moving products, optimise inventory, reduce unnecessary stock costs, and allocate shelf space more effectively.
 
 3.**Category Performance:** Helps business owners understand which product categories generate the most revenue, enabling better marketing budget allocation and strategic business decisions.
    
-4. **Regional and Employee Performance:** Helps managers evaluate sales performance across different regions and employees, identify underperforming areas, and provide targeted support where necessary.
+4.**Regional and Employee Performance:** Helps managers evaluate sales performance across different regions and employees, identify underperforming areas, and provide targeted support where necessary.
 
 5.**Customer Performance:** Helps retailers identify their most valuable customers, reward customer loyalty, and develop targeted strategies to re-engage customers with declining purchasing activity.
 
